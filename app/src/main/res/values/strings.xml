@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Nom de l'application (affiché dans le launcher, etc.) -->
+    <string name="app_name">BehealthyApp</string>
+
+    <!-- Texte du bouton "Suivant" -->
+    <string name="btn_next">Suivant</string>
+
+    <!-- Message de bienvenue sur l'écran d'accueil -->
+    <string name="welcome_message">Bienvenue STIC L2 SR 2025/2026</string>
+
+    <!-- Titre de l'écran Profil -->
+    <string name="text">Mon Profil</string>  <!-- ← Ligne ajoutée -->
+
+</resources>
